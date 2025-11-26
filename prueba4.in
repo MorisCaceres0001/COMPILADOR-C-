@@ -1,0 +1,12 @@
+#include <iostream>
+
+using namespace std;
+
+main() {
+	int a;
+	a = 10;
+	while (a) {
+	cout << 1 << endl;
+	}
+return 0;
+}

@@ -1,0 +1,17 @@
+#include <iostream>
+
+using namespace std;
+
+main() {
+	int a;
+	a = 5;
+	int b;
+	b= 6;
+	//Este es un comentario
+   	if ( a == b ) {
+		cout << 2 << endl;
+	} else {
+		cout << 2 << endl;	
+	}
+return 0;
+}

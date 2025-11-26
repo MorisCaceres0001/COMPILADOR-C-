@@ -1,0 +1,15 @@
+#include <iostream>
+
+using namespace std;
+
+main() {
+	//Este es un comentario
+   	int n3;
+	n3 = 6+6;
+	int var;
+	//Este es un monetario mas
+	var = 10-2;
+	cout << n3 << endl;
+	cout << var << endl;
+return 0;
+}

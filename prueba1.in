@@ -1,0 +1,13 @@
+ public class Main {
+    public static void main(String[] args) {
+        int n1, n2, n4;
+
+        // Este bloque de código no se debe ejecutar
+
+        int n3;
+        n3 = 6;
+        System.out.println(n3);
+
+        // Este bloque de código no se debe ejecutar
+        String b1;
+}
